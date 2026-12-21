@@ -1,5 +1,4 @@
 # AI-Driven-Fairness-and-Bias-Mitigation-in-Credit-Scoring
-# AI-Driven Fairness and Bias Mitigation in Credit Scoring
 
 ## Project Overview
 This project focuses on detecting and evaluating bias in machine learning models used for credit scoring. It aims to examine whether credit risk predictions differ unfairly across demographic groups and explore fairness-aware machine learning techniques to reduce such differences.
